@@ -1,0 +1,202 @@
+{
+  "users": [
+    {
+      "id": "usr_98df10dd1199",
+      "createdAt": "2026-11-16T11:37:05.573Z",
+      "name": "Dr. Placement Officer",
+      "email": "officer@college.edu",
+      "password": "$2a$10$tuXnOeGd5bSs.F3abTyCPeQ1W7.hM5BAsaGKsBlUOv.2s6yuuwYw2",
+      "college": "General Engineering College",
+      "role": "admin"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_9954db70db0a",
+      "createdAt": "2026-11-16T11:37:05.640Z",
+      "question": "An article is bought for $200 and sold to make a profit of 10%. What is the selling price of the article?",
+      "options": [
+        "$205",
+        "$220",
+        "$240",
+        "$255"
+      ],
+      "correctAnswer": 1,
+      "category": "quantitative",
+      "difficulty": "Medium",
+      "topic": "Percentages & Profit Loss",
+      "explanation": "Selling Price = Cost Price * (1 + Profit% / 100) = 200 * (1 + 10/100) = $220.",
+      "aiGenerated": true
+    },
+    {
+      "id": "q_9e91d24195c2",
+      "createdAt": "2026-11-16T11:37:05.640Z",
+      "question": "Person A can complete a project in 12 days and Person B can complete the same project in 20 days. In how many days can they complete it together?",
+      "options": [
+        "7.5 days",
+        "9.5 days",
+        "6 days",
+        "11.5 days"
+      ],
+      "correctAnswer": 0,
+      "category": "quantitative",
+      "difficulty": "Medium",
+      "topic": "Time and Work",
+      "explanation": "A's 1 day work = 1/12, B's 1 day work = 1/20. Together in 1 day = 1/12 + 1/20 = 8/60. Days needed = 7.5 days.",
+      "aiGenerated": true
+    },
+    {
+      "id": "q_5fce631f9c86",
+      "createdAt": "2026-11-16T11:37:05.640Z",
+      "question": "The average score of 5 students in an aptitude test is 22. If the highest score of 32 is excluded, what is the new average of the remaining students?",
+      "options": [
+        "18.0",
+        "19.5",
+        "21.5",
+        "23.0"
+      ],
+      "correctAnswer": 1,
+      "category": "quantitative",
+      "difficulty": "Medium",
+      "topic": "Averages & Ratios",
+      "explanation": "Total score of 5 students = 5 * 22 = 110. After excluding 32, remaining sum = 78. New average = 78 / 4 = 19.5.",
+      "aiGenerated": true
+    },
+    {
+      "id": "q_671828545b20",
+      "createdAt": "2026-11-16T11:37:05.638Z",
+      "question": "In a class of 60 students, 40% are girls. How many boys are there?",
+      "options": [
+        "24",
+        "36",
+        "40",
+        "48"
+      ],
+      "correctAnswer": 1,
+      "category": "quantitative",
+      "difficulty": "Easy",
+      "explanation": "Girls = 40% of 60 = 24. Boys = 60 - 24 = 36.",
+      "topic": "General Aptitude"
+    },
+    {
+      "id": "q-1",
+      "question": "A train 240 m in length crosses a telegraph post in 16 seconds. What is the speed of the train in km/hr?",
+      "options": [
+        "48 km/hr",
+        "54 km/hr",
+        "60 km/hr",
+        "72 km/hr"
+      ],
+      "correctAnswer": 1,
+      "category": "quantitative",
+      "difficulty": "Easy",
+      "topic": "Speed, Time & Distance",
+      "explanation": "Speed = Distance / Time = 240 / 16 = 15 m/sec. Convert to km/hr: 15 * (18 / 5) = 54 km/hr.",
+      "createdAt": "2026-11-16T11:37:05.504Z"
+    },
+    {
+      "id": "q-2",
+      "question": "A and B can do a piece of work in 12 days, B and C in 15 days, and C and A in 20 days. How long will A alone take to finish the work?",
+      "options": [
+        "20 days",
+        "30 days",
+        "40 days",
+        "60 days"
+      ],
+      "correctAnswer": 1,
+      "category": "quantitative",
+      "difficulty": "Medium",
+      "topic": "Time and Work",
+      "explanation": "2(A + B + C)'s 1 day work = 1/12 + 1/15 + 1/20 = 12/60 = 1/5. (A + B + C)'s 1 day work = 1/10. A's 1 day work = 1/10 - 1/15 = 1/30. A takes 30 days.",
+      "createdAt": "2026-11-16T11:37:05.505Z"
+    },
+    {
+      "id": "q-3",
+      "question": "Statements: All mangoes are golden. No golden things are cheap. Conclusions: 1. All mangoes are cheap. 2. Golden things are not mangoes.",
+      "options": [
+        "Only conclusion 1 follows",
+        "Only conclusion 2 follows",
+        "Neither 1 nor 2 follows",
+        "Both 1 and 2 follow"
+      ],
+      "correctAnswer": 2,
+      "category": "logical",
+      "difficulty": "Medium",
+      "topic": "Syllogisms",
+      "explanation": "Since mangoes are golden and golden things are not cheap, mangoes cannot be cheap (negates 1). Golden things can include mangoes (negates 2). Hence neither follows.",
+      "createdAt": "2026-11-16T11:37:05.505Z"
+    },
+    {
+      "id": "q-4",
+      "question": "Choose the word which is most nearly the OPPOSITE in meaning to the given word: CANDID",
+      "options": [
+        "Frank",
+        "Devious",
+        "Direct",
+        "Blunt"
+      ],
+      "correctAnswer": 1,
+      "category": "verbal",
+      "difficulty": "Easy",
+      "topic": "Antonyms",
+      "explanation": "Candid means truthful and straightforward. Devious means deceitful or underhanded, which is the exact antonym.",
+      "createdAt": "2026-11-16T11:37:05.505Z"
+    },
+    {
+      "id": "q-5",
+      "question": "If \"CLOUD\" is coded as \"ENQWF\", how is \"RAINY\" coded in that language?",
+      "options": [
+        "TCOPA",
+        "TCKPA",
+        "TCKPB",
+        "UBKPA"
+      ],
+      "correctAnswer": 1,
+      "category": "logical",
+      "difficulty": "Medium",
+      "topic": "Coding-Decoding",
+      "explanation": "Pattern is +2 for each letter: R(+2)->T, A(+2)->C, I(+2)->K, N(+2)->P, Y(+2)->A. Hence, TCKPA.",
+      "createdAt": "2026-11-16T11:37:05.505Z"
+    }
+  ],
+  "tests": [
+    {
+      "id": "test_307471aacfa9",
+      "createdAt": "2026-11-16T11:37:05.643Z",
+      "status": "published",
+      "title": "TCS NQT National Qualifier 2026",
+      "category": "mixed",
+      "duration": 60,
+      "numberOfQuestions": 5,
+      "passingScore": 60,
+      "negativeMarking": 0.25,
+      "companyPattern": "TCS NQT",
+      "questionIds": [
+        "q_9954db70db0a",
+        "q_9e91d24195c2",
+        "q_5fce631f9c86",
+        "q_671828545b20",
+        "q-1"
+      ]
+    },
+    {
+      "id": "test-default",
+      "title": "TCS NQT Standard Aptitude Mock Test",
+      "category": "mixed",
+      "duration": 45,
+      "numberOfQuestions": 5,
+      "passingScore": 60,
+      "negativeMarking": 0.25,
+      "companyPattern": "TCS NQT",
+      "questionIds": [
+        "q-1",
+        "q-2",
+        "q-3",
+        "q-4",
+        "q-5"
+      ],
+      "status": "published",
+      "createdAt": "2026-11-16T11:37:05.506Z"
+    }
+  ]
+}
